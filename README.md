@@ -74,6 +74,23 @@ cp .env.example .env
 docker compose up --build
 ```
 
+## Frontend (Vue 3)
+
+O frontend foi criado em `frontend/` com Vue 3 + Vite + TypeScript + Pinia + Tailwind.
+
+```bash
+cd frontend
+cp .env.example .env
+npm install
+npm run dev
+```
+
+Build de producao:
+
+```bash
+npm run build
+```
+
 ## Testes
 
 ```bash
